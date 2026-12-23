@@ -1,25 +1,47 @@
 {
   "expo": {
-    "name": "appteste",
-    "slug": "appteste",
+    "name": "Veste",
+    "slug": "veste",
+    "scheme": "veste",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAF7F2"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.veste.app"
     },
     "android": {
+      "package": "com.veste.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#4A2343",
+        "foregroundImage": "./assets/icon.png",
+        "backgroundImage": "./assets/icon.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O Veste acessa suas fotos para catalogar suas peças e montar looks.",
+          "cameraPermission": "O Veste usa a câmera para fotografar suas peças de roupa.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-asset"
+    ]
   }
 }
